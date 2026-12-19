@@ -1,6 +1,6 @@
 # Andamento do projeto
 
-Atualizado em 4 de novembro de 2026.
+Atualizado em 18 de dezembro de 2026.
 
 ## Regra de continuidade
 
@@ -117,3 +117,9 @@ A pedido do coordenador, a **Escola Fred Hansen** foi cadastrada no banco local 
 Em 04/11/2026, o coordenador decidiu usar o próprio notebook por um bom período e aprovou preparar atalhos, backup e instruções. A publicação foi adiada. O subdomínio `tarefas.fredhansen.com.br` permanece como preferência futura; não houve alteração de DNS nem contratação. A proposta AWS está arquivada em `etapa-8-aws.md`.
 
 O [guia da etapa 8](etapa-8-notebook.md) passa a orientar a operação atual. O documento Word da etapa 1 permanece como registro do planejamento original.
+
+## Atualização de segurança em 18 de dezembro de 2026
+
+O Next.js passou de 16.4.4 para 16.4.6 e a dependência indireta semver passou de 7.8.5 para 7.8.6. As exceções de instalação específicas do Next.js 16.4.4 foram removidas. A instalação com as versões fixadas foi validada e a auditoria do pnpm passou de oito avisos moderados para nenhum alerta conhecido.
+
+O sistema compilou e iniciou pelo fluxo do notebook na nova pasta. Os testes de banco, isolamento de dados, datas, autenticação, recuperação de senha, tarefas, agenda, entregas, arquivos privados, relatórios e exportação passaram. O encerramento pelo atalho também foi verificado.
